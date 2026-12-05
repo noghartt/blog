@@ -1,6 +1,18 @@
 {
-  "lastUpdate": "2026-11-26T05:47:22.112Z",
+  "lastUpdate": "2026-12-05T05:00:09.811Z",
   "data": [
+    {
+      "id": "01m8jv89sw6j6hyppjstydq5d8",
+      "title": "Worshipping at the altar of Brendan Gregg",
+      "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+      "savedAt": "2026-11-29T05:08:13.244000+00:00",
+      "description": "Rewind can replay recorded runs to show where build and test time is spent. Its new `rewind time` command reveals the critical path and whether processes are computing or waiting. This helps developers find what limits speed and inspect the exact moment it happens.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
     {
       "id": "01m85sp297q9kvhve0efdvf4p8",
       "title": "🟧 The internet turns good taste into bad taste",
