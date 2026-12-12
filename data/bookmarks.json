@@ -1,6 +1,120 @@
 {
-  "lastUpdate": "2026-11-26T05:47:22.112Z",
+  "lastUpdate": "2026-12-12T12:48:12.561Z",
   "data": [
+    {
+      "id": "01m9f8bdf8sq34ep5rsym37pw4",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "savedAt": "2026-12-10T05:55:50.888000+00:00",
+      "description": "The article explores unusual keyboards from early computers and workstations. Designs ranged from tiny membrane keys to special function keys and built-in joysticks. Most keyboards eventually settled into the familiar modern layout.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m9f84fzzxhg8x2t8krx7za69",
+      "title": "A shallow dive into formal verification",
+      "url": "https://vitalik.eth.limo/general/2026/05/18/fv.html",
+      "savedAt": "2026-12-10T05:52:04.095000+00:00",
+      "description": "Formal verification uses computer-checked proofs to test whether code meets written rules. It can help find bugs and improve the security of complex systems, especially when combined with AI. But it cannot prove that the rules match human intentions or cover every risk.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m9cdqvknwgnt17408yba37vn",
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap.",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "savedAt": "2026-12-09T03:32:18.165000+00:00",
+      "description": "The OCaml compiler is built using an older compiler, creating a chain that could hide malicious code. The authors use an independent interpreter to rebuild the compiler and check that its bootstrap process is trustworthy. They now continuously publish checks for OCaml’s development and release branches.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m96dh05zrddeyb0y054ney5w",
+      "title": "To avoid being replaced by LLMs, do what they can't",
+      "url": "https://www.seangoedecke.com/what-llms-cant-do/",
+      "savedAt": "2026-12-06T19:33:06.879000+00:00",
+      "description": "Learn AI, build your career, and focus on complex legacy code that AI may take longer to handle.  \nAs AI improves, engineers who can make and deliver reliable commitments will remain valuable.  \nThe last engineers may be those trusted to oversee AI and answer for its work.",
+      "tags": [
+        "career"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m969xek7akhpczs8n8aneb4f",
+      "title": "Inequality Doesn’t Matter That Much",
+      "url": "https://www.cremieux.xyz/p/inequality-doesnt-matter-that-much",
+      "savedAt": "2026-12-06T18:30:00.551000+00:00",
+      "description": "The article argues that actual inequality has little proven effect on health, happiness, or crime. People’s perceptions of inequality, shaped partly by beliefs about fairness, better predict support for redistribution. The author concludes that attention to inequality may matter more than inequality itself.",
+      "tags": [
+        "economy",
+        "society"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m966rfxdtc2zff0spvmwg0pk",
+      "title": "Mac at any scale",
+      "url": "https://namespace.so/blog/mac-at-any-scale",
+      "savedAt": "2026-12-06T17:34:52.333000+00:00",
+      "description": "Namespace runs Mac virtual machines for customers who need macOS, sometimes using MacBooks in datacenter racks. Apple’s tools impose limits, so the team is building ways to manage and securely run VMs efficiently. A major challenge is creating and distributing huge macOS images across hundreds of machines.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m962a776m3jm0v3aj9q2cs4p",
+      "title": "Traffic mix matters",
+      "url": "https://brooker.co.za/blog/2026/11/18/workload-mix.html",
+      "savedAt": "2026-12-06T16:17:10.374000+00:00",
+      "description": "System performance depends heavily on the mix of requests it receives. Skewed traffic can hurt systems with locks but boost systems with effective caches. Load tests should match real-world traffic to predict performance accurately.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m95z959phq6xk5y88vnaxa2k",
+      "title": "In Defense of the \"Research Blog\"",
+      "url": "https://atharva-naik.github.io/blog/in-defense-of-the-research-blog/",
+      "savedAt": "2026-12-06T15:24:09.910000+00:00",
+      "description": "Research blogs can share early ideas and useful results, even if they have fewer experiments than papers. They can be as transparent and reproducible as many preprints, especially when authors share their data and methods. Blogs and papers should complement each other: blogs for work in progress, papers for more complete research.",
+      "tags": [
+        "cs"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m94qdydj7k0cw39mqnpep9e0",
+      "title": "Falsehoods programmers believe about time, in a single list",
+      "url": "https://gist.github.com/timvisee/fcda9bbdff88d45cc9061606b4b923ca",
+      "savedAt": "2026-12-06T03:47:43.666000+00:00",
+      "description": "Time is more complicated than programmers often expect. Clocks, time zones, calendars, and timestamps can behave in surprising ways. Use a trusted date-and-time library instead of making your own.",
+      "tags": [
+        "cs",
+        "favorites"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m8jv89sw6j6hyppjstydq5d8",
+      "title": "Worshipping at the altar of Brendan Gregg",
+      "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+      "savedAt": "2026-11-29T05:08:13.244000+00:00",
+      "description": "Rewind can replay recorded runs to show where build and test time is spent. Its new `rewind time` command reveals the critical path and whether processes are computing or waiting. This helps developers find what limits speed and inspect the exact moment it happens.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
     {
       "id": "01m85sp297q9kvhve0efdvf4p8",
       "title": "🟧 The internet turns good taste into bad taste",
