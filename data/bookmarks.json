@@ -1,6 +1,287 @@
 {
-  "lastUpdate": "2026-11-26T05:47:22.112Z",
+  "lastUpdate": "2026-12-26T03:41:46.796Z",
   "data": [
+    {
+      "id": "01maqyg93m8pb8x36x667tbmzt",
+      "title": "Challenging projects every programmer should try",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "savedAt": "2026-12-26T01:12:36.212000+00:00",
+      "description": "The article suggests building challenging projects to learn programming skills. Ideas include a text editor, a game, a compiler, and a mini operating system. Harder options include making a spreadsheet or a video game emulator.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01maqeyn6t3p6h9qbb6yxfj98b",
+      "title": "Systems & Specs",
+      "url": "https://people.csail.mit.edu/rachit/post/specs/",
+      "savedAt": "2026-12-25T20:40:50.137000+00:00",
+      "description": "LLMs are improving so quickly that systems research projects may become outdated before they are finished. The author argues that researchers should build larger systems and study harder properties, using LLMs to help. This could let systems research keep making a real-world impact as AI improves.",
+      "tags": [
+        "research"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01macpr1pe688wp1cm1p1k08ny",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "savedAt": "2026-12-21T16:25:23.406000+00:00",
+      "description": "Formal methods only help when the tools, specifications, and assumptions fit the problem. AI-generated proofs can mislead if people cannot explain what was proved or check that the proof works. Testing and careful review are still essential.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01macnm7m3a38ybrdz8gcwwrkp",
+      "title": "Message Queues",
+      "url": "https://blog.alexewerlof.com/p/message-queues",
+      "savedAt": "2026-12-21T16:05:49.826000+00:00",
+      "description": "Message queues connect services by holding tasks until workers are ready. They smooth traffic spikes, let services scale independently, and help recover from failures. Use retries, alerts, and dead letter queues to manage messages that keep failing.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01maafg1wzpmyw9yq17z0rp357",
+      "title": "My structural thinkinga journey into how I do design",
+      "url": "https://zehfernandes.com/wayofdesign",
+      "savedAt": "2026-12-20T19:40:12.575000+00:00",
+      "description": "Design is about seeing the world clearly and balancing creativity with practical decisions. Computers help explore many ideas, but humans must choose what works best for people. Good design respects diversity, listens to others, and aims to improve life for everyone.",
+      "tags": [
+        "design"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01maafbwdpysranwj4th8228qt",
+      "title": "If you want failover to work well, use it often.",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "savedAt": "2026-12-20T19:37:55.894000+00:00",
+      "description": "Failover systems can fail if they sit unused, even when health checks look good.  \nUse failover regularly during planned changes to find problems and make the process familiar.  \nAlso test automatic recovery separately, since planned failovers don’t cover every failure.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma9ve0731tfjk2552kvavjtk",
+      "title": "UI style guides",
+      "url": "https://aresluna.org/ui-style-guides/",
+      "savedAt": "2026-12-20T13:49:33.795000+00:00",
+      "description": "This collection gathers interface style guides from the early 1980s to today. The guides are grouped by theme and era, with some scanned or cleaned up for easier viewing. You can also download them all in one archive.",
+      "tags": [
+        "design"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma9vbe4aa3ztdx04hvex4y3h",
+      "title": "lua for data representation",
+      "url": "https://citrons.xyz/journal/2025-07-23",
+      "savedAt": "2026-12-20T13:48:09.738000+00:00",
+      "description": "Lua can represent data and configuration in several flexible ways, including tables and simple commands.  \nIts readable syntax and ability to handle large files make it useful, especially in projects that already use Lua.  \nBecause Lua files can run code, only load trusted files or carefully sandbox them.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma9vanytgb7xs3fvdpfmth3j",
+      "title": "A purely functional version control system",
+      "url": "https://fzakaria.com/2026/12/14/a-purely-functional-version-control-system",
+      "savedAt": "2026-12-20T13:47:44.986000+00:00",
+      "description": "The author proposes drvcs, a version control system where each commit is a reproducible build recipe. This can automatically rerun changes after rebasing and reuse unchanged results. Keeping the commands that create code also makes changes easier to reproduce and understand.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma9v374hj2we189cdz6p91dk",
+      "title": "Dafuq is a deterministic VM?",
+      "url": "https://fzakaria.com/2026/10/24/dafuq-is-a-deterministic-vm",
+      "savedAt": "2026-12-20T13:43:40.433000+00:00",
+      "description": "Rewind makes a virtual machine repeat the same run when given the same inputs. It controls time, randomness, and interrupts, while recording key events. Because it can skip idle time, a one-second sleep may take less than a second in real time.",
+      "tags": [
+        "cs"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma9tmqfvrqmmsqmzs0f74c34",
+      "title": "The Legend of John Von Neumann",
+      "url": "https://gwern.net/doc/math/1973-halmos.pdf",
+      "savedAt": "2026-12-20T13:35:45.657000+00:00",
+      "description": "John von Neumann was a brilliant mathematician known for his contributions to quantum physics, high-speed computing, and economics. He had exceptional intelligence from a young age and made significant advancements in various fields of mathematics. Von Neumann's work spanned from pure mathematics to applied mathematics, including research on operator theory, ergodic theory, and the theory of electronic computers.",
+      "tags": [],
+      "category": "pdf",
+      "location": "new"
+    },
+    {
+      "id": "01ma9tefz6pw8ccbfjrapfxerj",
+      "title": "The Bitter Lesson",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html",
+      "savedAt": "2026-12-20T13:32:21.350000+00:00",
+      "description": "AI works best in the long run when it uses more computing power through general methods like search and learning.  \nHand-built human knowledge can help at first, but often limits future progress.  \nInstead of programming what we know, we should build systems that can discover knowledge for themselves.",
+      "tags": [
+        "cs/ai"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma85jsfxgyd3mchkx6918e83",
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "savedAt": "2026-12-19T22:08:27.645000+00:00",
+      "description": "NixOS tests often waste time waiting for services and timers. Rewind uses a virtual clock to skip idle time, making tests much faster than QEMU. It also records runs so failures can be replayed and debugged.",
+      "tags": [
+        "cs",
+        "tools/nix"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma84c8ydx4epq8bv1mhm0d0n",
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "savedAt": "2026-12-19T21:47:25.517000+00:00",
+      "description": "Intellectual careers once offered good pay without much risk of rejection or embarrassment. AI is making those jobs less secure. People may need to embrace selling, uncertainty, and looking foolish to stay valuable.",
+      "tags": [
+        "self-improvement"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01ma820pzmzjcmd71cpdy0220h",
+      "title": "TLA+ mental models",
+      "url": "https://muratbuffalo.blogspot.com/2026/03/tla-mental-models.html",
+      "savedAt": "2026-12-19T21:06:09.524000+00:00",
+      "description": "TLA+ helps simplify complex distributed systems by focusing on key abstractions and a global shared memory model. It encourages careful reasoning through invariants and stepwise refinement to explore different designs safely. Sharing clear TLA+ models improves team understanding and supports building better systems, especially as AI becomes more involved in coding.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m9f8bdf8sq34ep5rsym37pw4",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "savedAt": "2026-12-10T05:55:50.888000+00:00",
+      "description": "The article explores unusual keyboards from early computers and workstations. Designs ranged from tiny membrane keys to special function keys and built-in joysticks. Most keyboards eventually settled into the familiar modern layout.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m9f84fzzxhg8x2t8krx7za69",
+      "title": "A shallow dive into formal verification",
+      "url": "https://vitalik.eth.limo/general/2026/05/18/fv.html",
+      "savedAt": "2026-12-10T05:52:04.095000+00:00",
+      "description": "Formal verification uses computer-checked proofs to test whether code meets written rules. It can help find bugs and improve the security of complex systems, especially when combined with AI. But it cannot prove that the rules match human intentions or cover every risk.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m9cdqvknwgnt17408yba37vn",
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap.",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "savedAt": "2026-12-09T03:32:18.165000+00:00",
+      "description": "The OCaml compiler is built using an older compiler, creating a chain that could hide malicious code. The authors use an independent interpreter to rebuild the compiler and check that its bootstrap process is trustworthy. They now continuously publish checks for OCaml’s development and release branches.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m96dh05zrddeyb0y054ney5w",
+      "title": "To avoid being replaced by LLMs, do what they can't",
+      "url": "https://www.seangoedecke.com/what-llms-cant-do/",
+      "savedAt": "2026-12-06T19:33:06.879000+00:00",
+      "description": "Learn AI, build your career, and focus on complex legacy code that AI may take longer to handle.  \nAs AI improves, engineers who can make and deliver reliable commitments will remain valuable.  \nThe last engineers may be those trusted to oversee AI and answer for its work.",
+      "tags": [
+        "career"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m969xek7akhpczs8n8aneb4f",
+      "title": "Inequality Doesn’t Matter That Much",
+      "url": "https://www.cremieux.xyz/p/inequality-doesnt-matter-that-much",
+      "savedAt": "2026-12-06T18:30:00.551000+00:00",
+      "description": "The article argues that actual inequality has little proven effect on health, happiness, or crime. People’s perceptions of inequality, shaped partly by beliefs about fairness, better predict support for redistribution. The author concludes that attention to inequality may matter more than inequality itself.",
+      "tags": [
+        "economy",
+        "society"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m966rfxdtc2zff0spvmwg0pk",
+      "title": "Mac at any scale",
+      "url": "https://namespace.so/blog/mac-at-any-scale",
+      "savedAt": "2026-12-06T17:34:52.333000+00:00",
+      "description": "Namespace runs Mac virtual machines for customers who need macOS, sometimes using MacBooks in datacenter racks. Apple’s tools impose limits, so the team is building ways to manage and securely run VMs efficiently. A major challenge is creating and distributing huge macOS images across hundreds of machines.",
+      "tags": [],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m962a776m3jm0v3aj9q2cs4p",
+      "title": "Traffic mix matters",
+      "url": "https://brooker.co.za/blog/2026/11/18/workload-mix.html",
+      "savedAt": "2026-12-06T16:17:10.374000+00:00",
+      "description": "System performance depends heavily on the mix of requests it receives. Skewed traffic can hurt systems with locks but boost systems with effective caches. Load tests should match real-world traffic to predict performance accurately.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m95z959phq6xk5y88vnaxa2k",
+      "title": "In Defense of the \"Research Blog\"",
+      "url": "https://atharva-naik.github.io/blog/in-defense-of-the-research-blog/",
+      "savedAt": "2026-12-06T15:24:09.910000+00:00",
+      "description": "Research blogs can share early ideas and useful results, even if they have fewer experiments than papers. They can be as transparent and reproducible as many preprints, especially when authors share their data and methods. Blogs and papers should complement each other: blogs for work in progress, papers for more complete research.",
+      "tags": [
+        "cs"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m94qdydj7k0cw39mqnpep9e0",
+      "title": "Falsehoods programmers believe about time, in a single list",
+      "url": "https://gist.github.com/timvisee/fcda9bbdff88d45cc9061606b4b923ca",
+      "savedAt": "2026-12-06T03:47:43.666000+00:00",
+      "description": "Time is more complicated than programmers often expect. Clocks, time zones, calendars, and timestamps can behave in surprising ways. Use a trusted date-and-time library instead of making your own.",
+      "tags": [
+        "cs",
+        "favorites"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01m8jv89sw6j6hyppjstydq5d8",
+      "title": "Worshipping at the altar of Brendan Gregg",
+      "url": "https://fzakaria.com/2026/11/12/worshipping-at-the-altar-of-brendan-gregg",
+      "savedAt": "2026-11-29T05:08:13.244000+00:00",
+      "description": "Rewind can replay recorded runs to show where build and test time is spent. Its new `rewind time` command reveals the critical path and whether processes are computing or waiting. This helps developers find what limits speed and inspect the exact moment it happens.",
+      "tags": [
+        "cs/distsys"
+      ],
+      "category": "article",
+      "location": "new"
+    },
     {
       "id": "01m85sp297q9kvhve0efdvf4p8",
       "title": "🟧 The internet turns good taste into bad taste",
