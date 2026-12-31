@@ -1,6 +1,42 @@
 {
-  "lastUpdate": "2026-12-26T03:41:46.796Z",
+  "lastUpdate": "2026-12-31T04:08:53.047Z",
   "data": [
+    {
+      "id": "01mawbmkq4mqt0944ngxx2kp13",
+      "title": "My Quest for 60h/week of Deep Work",
+      "url": "https://bosoncutter.substack.com/p/my-quest-for-60hweek-of-deep-work",
+      "savedAt": "2026-12-27T18:19:07.364000+00:00",
+      "description": "The author tracks deep work to measure how much focused work he actually does. He hopes to reach 60 hours a week, but says it is very difficult. He plans to save time by reducing distractions, meal prep, and breaks between tasks.",
+      "tags": [
+        "productivity"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01mawb54wrkpz7d2afsxw4ajr5",
+      "title": "How to Manage Multiple Interests (Without Spreading Yourself Thin)",
+      "url": "https://samuelrinko.substack.com/p/how-to-manage-multiple-interests",
+      "savedAt": "2026-12-27T18:10:40.664000+00:00",
+      "description": "Trying to pursue too many interests can prevent real progress. Choose a few priorities and give each interest a different level of time and effort. Accept that you can’t learn everything, and build steady habits around what matters most.",
+      "tags": [
+        "learning"
+      ],
+      "category": "article",
+      "location": "new"
+    },
+    {
+      "id": "01maw9733jhqjge42ye9eefhvx",
+      "title": "A personal curriculum will save your mind.",
+      "url": "https://insightsamuel.substack.com/p/a-personal-curriculum-will-save-your",
+      "savedAt": "2026-12-27T17:36:47.217000+00:00",
+      "description": "A personal curriculum gives self-directed learning focus and structure. Choose goals, resources, and practical assignments, then study consistently in a supportive setting. Make time to rest so learning can last.",
+      "tags": [
+        "learning"
+      ],
+      "category": "article",
+      "location": "new"
+    },
     {
       "id": "01maqyg93m8pb8x36x667tbmzt",
       "title": "Challenging projects every programmer should try",
